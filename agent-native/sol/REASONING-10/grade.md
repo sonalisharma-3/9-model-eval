@@ -1,6 +1,6 @@
 # REASONING-10: 0 of 3 checkpoints passed (completion 0.00)
 
-Branch `sandbox-e150-an-sol-reasoning-10-072428`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-an-sol-reasoning-10-689a06`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|

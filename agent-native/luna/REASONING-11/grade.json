@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gpt-6-luna",
   "arm": "agent-native",
-  "branch": "sandbox-e150-an-luna-reasoning-11-b94b9d"
+  "branch": "sandbox-e150-an-luna-reasoning-11-9a14ab"
 }

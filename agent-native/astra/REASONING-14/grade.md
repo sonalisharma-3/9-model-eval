@@ -1,6 +1,6 @@
 # REASONING-14: 0 of 3 checkpoints passed (completion 0.00)
 
-Branch `sandbox-e150-an-astra-reasoning-14-0d9e37`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-an-astra-reasoning-14-7d354a`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|

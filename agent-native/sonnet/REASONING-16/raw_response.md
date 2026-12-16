@@ -1,1 +1,1 @@
-Credit balance is too low
+{"hyperkalemia": true, "max_potassium": 6.5, "result_count": 10}

@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gpt-6.2-astra",
   "arm": "agent-native",
-  "branch": "sandbox-e150-an-astra-reasoning-10-1bcc5e"
+  "branch": "sandbox-e150-an-astra-reasoning-10-55480a"
 }

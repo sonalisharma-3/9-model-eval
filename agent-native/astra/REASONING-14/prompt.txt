@@ -5,8 +5,8 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5350/?branch=sandbox-e150-an-astra-reasoning-14-0d9e37 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-astra-reasoning-14-0d9e37 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-astra-reasoning-14-0d9e37" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-astra-reasoning-14-7d354a (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-astra-reasoning-14-7d354a on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-astra-reasoning-14-7d354a" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
 
 TASK REASONING-14 (role: physician)
 Patient N931722 (Atrial fibrillation): for the hospital stay from 2111-01-17 to 2111-01-23 (UTC dates, inclusive; use every result timed inside those days), apply this rule: hyperkalemia: any serum potassium (lab name "Potassium", not whole blood or urine) above 5.5 mEq/L. Is the rule met? Also give the max potassium in that window (mEq/L) and how many of those results fall in the window.
