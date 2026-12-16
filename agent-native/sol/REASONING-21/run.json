@@ -1,0 +1,20 @@
+{
+  "task": "REASONING-21",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-reasoning-21-acacfa",
+  "started": "2026-12-16T22:01:53.285Z",
+  "setup": "branch sandbox-e150-an-sol-reasoning-21-acacfa ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 1,
+  "seconds": 6,
+  "quota_hit": false,
+  "tool_calls": {},
+  "tool_calls_total": 0,
+  "answer_parsed": false
+}

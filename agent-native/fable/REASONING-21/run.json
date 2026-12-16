@@ -1,0 +1,22 @@
+{
+  "task": "REASONING-21",
+  "category": "REASONING",
+  "family": "RULE-HYPERK",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "claude-fable-5-2",
+  "model_key": "fable",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-fable-reasoning-21-2c4ee4",
+  "started": "2026-12-16T22:01:53.005Z",
+  "setup": "branch sandbox-e150-an-fable-reasoning-21-2c4ee4 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 1,
+  "seconds": 7,
+  "turns": 1,
+  "cost_usd": 0,
+  "quota_hit": false,
+  "tool_calls": {},
+  "tool_calls_total": 0,
+  "answer_parsed": false
+}
