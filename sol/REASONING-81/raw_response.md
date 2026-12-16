@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"The patient chart remained on Loading, so the medication orders and MAR could not be verified."}

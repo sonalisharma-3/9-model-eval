@@ -1,0 +1,30 @@
+{
+  "task": "REASONING-62",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-reasoning-62-22d438",
+  "started": "2026-12-16T19:28:30.097Z",
+  "setup": "branch sandbox-e150-hydrogen-reasoning-62-22d438 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 49,
+    "browser_click": 31,
+    "browser_wait_for": 21,
+    "browser_type": 3,
+    "browser_take_screenshot": 1,
+    "browser_tabs": 1
+  },
+  "tool_calls_total": 108,
+  "answer_parsed": false
+}

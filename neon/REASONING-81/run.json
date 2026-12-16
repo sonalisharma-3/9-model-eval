@@ -1,0 +1,31 @@
+{
+  "task": "REASONING-81",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "gemini-4-neon-medium",
+  "model_key": "neon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-neon-reasoning-81-432365",
+  "started": "2026-12-16T19:51:18.306Z",
+  "setup": "branch sandbox-e150-neon-reasoning-81-432365 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 23,
+    "browser_wait_for": 20,
+    "browser_click": 12,
+    "browser_type": 2,
+    "browser_mouse_move_xy": 1,
+    "browser_mouse_wheel": 4,
+    "browser_take_screenshot": 4
+  },
+  "tool_calls_total": 67,
+  "answer_parsed": false
+}

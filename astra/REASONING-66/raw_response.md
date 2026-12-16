@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"The EHR failed to load the patient record after retrying. The order and MAR counts could not be verified."}

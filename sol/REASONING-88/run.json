@@ -1,0 +1,25 @@
+{
+  "task": "REASONING-88",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-sol-reasoning-88-6f6d3f",
+  "started": "2026-12-16T20:11:30.620Z",
+  "setup": "branch sandbox-e150-sol-reasoning-88-6f6d3f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 110,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 8,
+    "browser_click": 3,
+    "browser_press_key": 1
+  },
+  "tool_calls_total": 14,
+  "answer_parsed": true
+}
