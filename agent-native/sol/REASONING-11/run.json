@@ -1,0 +1,20 @@
+{
+  "task": "REASONING-11",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "agent-native",
+  "model": "gpt-6.2-sol",
+  "model_key": "sol",
+  "auth_mode": "api",
+  "base": "http://localhost:5350",
+  "branch": "sandbox-e150-an-sol-reasoning-11-278ccd",
+  "started": "2026-12-16T21:58:14.135Z",
+  "setup": "branch sandbox-e150-an-sol-reasoning-11-278ccd ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 1,
+  "seconds": 7,
+  "quota_hit": false,
+  "tool_calls": {},
+  "tool_calls_total": 0,
+  "answer_parsed": false
+}
