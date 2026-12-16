@@ -1,6 +1,6 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 22:25:40 UTC_
+_Last updated: 2026-12-16 22:26:41 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,15 +10,15 @@ _Last updated: 2026-12-16 22:25:40 UTC_
 | GPT 6.2 Astra | `agent-native/astra/` | 144/150 | 117 | 81.2% | +30.6% | 86.7% | 0 | 35s |
 | GPT 6.2 Sol | `agent-native/sol/` | 142/150 | 113 | 79.6% | +37.6% | 86.0% | 0 | 36s |
 | GPT 6 Luna | `agent-native/luna/` | 139/150 | 108 | 77.7% | +52.4% | 86.3% | 0 | 42s |
-| Gemini 4 Neon | `agent-native/neon/` | 137/150 | 128 | 93.4% | +23.4% | 96.7% | 0 | 92s |
+| Gemini 4 Neon | `agent-native/neon/` | 138/150 | 129 | 93.5% | +23.5% | 96.7% | 0 | 93s |
 | Gemini 4 Carbon | `agent-native/carbon/` | 135/150 | 121 | 89.6% | +23.6% | 91.7% | 8 | 270s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 138/150 | 126 | 91.3% | +37.3% | 95.0% | 0 | 66s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 139/150 | 127 | 91.4% | +37.4% | 95.1% | 0 | 68s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 22:25:40 UTC_
+_Last updated: 2026-12-16 22:26:41 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
