@@ -1,24 +1,24 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 22:14:38 UTC_
+_Last updated: 2026-12-16 22:15:43 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | `agent-native/opus/` | 129/150 | 107 | 82.9% | +18.9% | 86.0% | 0 | 30s |
-| Claude Sonnet | `agent-native/sonnet/` | 129/150 | 102 | 79.1% | +35.7% | 84.8% | 0 | 19s |
-| Claude Fable 5.2 | `agent-native/fable/` | 129/150 | 99 | 76.7% | +5.4% | 81.1% | 0 | 29s |
-| GPT 6.2 Astra | `agent-native/astra/` | 129/150 | 102 | 79.1% | +28.4% | 85.1% | 0 | 34s |
-| GPT 6.2 Sol | `agent-native/sol/` | 129/150 | 101 | 78.3% | +36.3% | 85.4% | 0 | 35s |
-| GPT 6 Luna | `agent-native/luna/` | 129/150 | 100 | 77.5% | +52.2% | 85.7% | 0 | 40s |
-| Gemini 4 Neon | `agent-native/neon/` | 128/150 | 119 | 93.0% | +23.0% | 96.4% | 0 | 90s |
-| Gemini 4 Carbon | `agent-native/carbon/` | 123/150 | 110 | 89.4% | +23.4% | 91.3% | 7 | 261s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 128/150 | 117 | 91.4% | +37.4% | 95.4% | 0 | 65s |
+| Claude Opus 5.5 | `agent-native/opus/` | 132/150 | 110 | 83.3% | +19.3% | 86.4% | 0 | 30s |
+| Claude Sonnet | `agent-native/sonnet/` | 132/150 | 104 | 78.8% | +35.5% | 84.8% | 0 | 19s |
+| Claude Fable 5.2 | `agent-native/fable/` | 132/150 | 99 | 75.0% | +3.7% | 79.3% | 0 | 29s |
+| GPT 6.2 Astra | `agent-native/astra/` | 130/150 | 103 | 79.2% | +28.6% | 85.3% | 0 | 34s |
+| GPT 6.2 Sol | `agent-native/sol/` | 131/150 | 103 | 78.6% | +36.6% | 85.6% | 0 | 35s |
+| GPT 6 Luna | `agent-native/luna/` | 130/150 | 101 | 77.7% | +52.4% | 85.8% | 0 | 39s |
+| Gemini 4 Neon | `agent-native/neon/` | 129/150 | 120 | 93.0% | +23.0% | 96.4% | 0 | 90s |
+| Gemini 4 Carbon | `agent-native/carbon/` | 127/150 | 113 | 89.0% | +23.0% | 91.1% | 8 | 266s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 130/150 | 119 | 91.5% | +37.5% | 95.5% | 0 | 66s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 22:14:38 UTC_
+_Last updated: 2026-12-16 22:15:43 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
