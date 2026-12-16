@@ -1,0 +1,31 @@
+{
+  "task": "REASONING-86",
+  "category": "REASONING",
+  "family": "D3-PHARMACY-MAR",
+  "role": "pharmacist",
+  "arm": "baseline",
+  "model": "gemini-4-carbon-medium",
+  "model_key": "carbon",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-carbon-reasoning-86-d3f39c",
+  "started": "2026-12-16T20:04:36.364Z",
+  "setup": "branch sandbox-e150-carbon-reasoning-86-d3f39c ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 2,
+    "browser_snapshot": 38,
+    "browser_click": 18,
+    "browser_type": 3,
+    "browser_wait_for": 20,
+    "browser_take_screenshot": 4,
+    "browser_mouse_click_xy": 2,
+    "browser_tabs": 2
+  },
+  "tool_calls_total": 89,
+  "answer_parsed": false
+}

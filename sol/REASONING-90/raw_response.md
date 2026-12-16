@@ -1,0 +1,1 @@
+{"ordered":null,"drug_order_count":null,"mar_admin_count":null,"error":"The EHR remained on Loading and did not return the patient record, so the medication orders and MAR counts could not be verified."}
