@@ -1,6 +1,6 @@
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 20:46:13 UTC_
+_Last updated: 2026-12-16 20:50:55 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,6 +10,6 @@ _Last updated: 2026-12-16 20:46:13 UTC_
 | GPT 6.2 Astra | `astra/` | 150/150 | 76 | 50.7% | 59.9% | 1 | 175s |
 | GPT 6.2 Sol | `sol/` | 150/150 | 63 | 42.0% | 52.1% | 0 | 122s |
 | GPT 6 Luna | `luna/` | 150/150 | 38 | 25.3% | 41.2% | 0 | 172s |
-| Gemini 4 Neon | `neon/` | 149/150 | 104 | 69.8% | 77.1% | 27 | 528s |
+| Gemini 4 Neon | `neon/` | 150/150 | 105 | 70.0% | 77.2% | 27 | 526s |
 | Gemini 4 Carbon | `carbon/` | 150/150 | 99 | 66.0% | 67.7% | 44 | 697s |
 | Gemini 4 Hydrogen | `hydrogen/` | 150/150 | 81 | 54.0% | 62.0% | 28 | 529s |
