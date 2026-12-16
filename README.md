@@ -1,24 +1,24 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 21:00:37 UTC_
+_Last updated: 2026-12-16 21:01:37 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | `agent-native/opus/` | 7/150 | 6 | 85.7% | +21.7% | 92.9% | 0 | 23s |
-| Claude Sonnet | `agent-native/sonnet/` | 7/150 | 5 | 71.4% | +28.1% | 78.6% | 0 | 13s |
-| Claude Fable 5.2 | `agent-native/fable/` | 6/150 | 5 | 83.3% | +12.0% | 91.7% | 0 | 15s |
-| GPT 6.2 Astra | `agent-native/astra/` | 6/150 | 5 | 83.3% | +32.7% | 91.7% | 0 | 28s |
-| GPT 6.2 Sol | `agent-native/sol/` | 5/150 | 4 | 80.0% | +38.0% | 90.0% | 0 | 35s |
-| GPT 6 Luna | `agent-native/luna/` | 6/150 | 5 | 83.3% | +58.0% | 91.7% | 0 | 27s |
-| Gemini 4 Neon | `agent-native/neon/` | 6/150 | 5 | 83.3% | +13.3% | 91.7% | 0 | 45s |
-| Gemini 4 Carbon | `agent-native/carbon/` | 1/150 | 1 | 100.0% | +34.0% | 100.0% | 0 | 80s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 4/150 | 3 | 75.0% | +21.0% | 87.5% | 0 | 43s |
+| Claude Opus 5.5 | `agent-native/opus/` | 10/150 | 9 | 90.0% | +26.0% | 95.0% | 0 | 22s |
+| Claude Sonnet | `agent-native/sonnet/` | 9/150 | 7 | 77.8% | +34.4% | 83.3% | 0 | 14s |
+| Claude Fable 5.2 | `agent-native/fable/` | 8/150 | 7 | 87.5% | +16.2% | 93.8% | 0 | 14s |
+| GPT 6.2 Astra | `agent-native/astra/` | 9/150 | 8 | 88.9% | +38.2% | 94.4% | 0 | 30s |
+| GPT 6.2 Sol | `agent-native/sol/` | 6/150 | 5 | 83.3% | +41.3% | 91.7% | 0 | 38s |
+| GPT 6 Luna | `agent-native/luna/` | 8/150 | 7 | 87.5% | +62.2% | 93.8% | 0 | 28s |
+| Gemini 4 Neon | `agent-native/neon/` | 9/150 | 8 | 88.9% | +18.9% | 94.4% | 0 | 38s |
+| Gemini 4 Carbon | `agent-native/carbon/` | 3/150 | 3 | 100.0% | +34.0% | 100.0% | 0 | 61s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 8/150 | 7 | 87.5% | +33.5% | 93.8% | 0 | 33s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 21:00:37 UTC_
+_Last updated: 2026-12-16 21:01:37 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
