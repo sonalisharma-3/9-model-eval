@@ -1,0 +1,278 @@
+node:internal/deps/undici/undici:15456
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:15456:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async callGemini (file:///Users/sonali/Downloads/dec15-16-results/gemini_mcp_agent.mjs:111:17)
+    at async file:///Users/sonali/Downloads/dec15-16-results/gemini_mcp_agent.mjs:204:18 {
+  [cause]: AggregateError [EHOSTUNREACH]: 
+      at internalConnectMultiple (node:net:1135:18)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5)
+      at internalConnectMultiple (node:net:1211:5) {
+    code: 'EHOSTUNREACH',
+    [errors]: [
+      Error: connect EHOSTUNREACH 2001:4860:4841:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56401)
+          at internalConnectMultiple (node:net:1207:16)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7)
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4841:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.115.4:443 - Local (10.0.0.184:56402)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7)
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.115.4',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 2001:4860:4844:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56403)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7)
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4844:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.118.4:443 - Local (10.0.0.184:56404)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7)
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.118.4',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 2001:4860:4840:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56405)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7)
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4840:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.112.4:443 - Local (10.0.0.184:56406)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7)
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.112.4',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 2001:4860:4843:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56407)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7)
+          at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4843:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.117.4:443 - Local (10.0.0.184:56408)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+          at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1553:7) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.117.4',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 2001:4860:4847:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56409)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4847:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.113.4:443 - Local (10.0.0.184:56410)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.113.4',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 2001:4860:4845:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56411)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4845:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.119.4:443 - Local (10.0.0.184:56412)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.119.4',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 2001:4860:4842:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56413)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4842:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.114.4:443 - Local (10.0.0.184:56414)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.114.4',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 2001:4860:4846:400:::443 - Local (2604:3d08:6579:e400:fce2:3789:5924:f002:56415)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '2001:4860:4846:400::',
+        port: 443
+      },
+      Error: connect EHOSTUNREACH 172.217.116.4:443 - Local (10.0.0.184:56416)
+          at internalConnectMultiple (node:net:1207:16)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5)
+          at internalConnectMultiple (node:net:1211:5) {
+        errno: -65,
+        code: 'EHOSTUNREACH',
+        syscall: 'connect',
+        address: '172.217.116.4',
+        port: 443
+      }
+    ]
+  }
+}
+
+Node.js v22.23.4
