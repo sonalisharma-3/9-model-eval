@@ -1,14 +1,14 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 22:40:50 UTC_
+_Last updated: 2026-12-16 22:41:48 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | `agent-native/opus/` | 138/150 | 129 | 93.5% | +29.5% | 96.4% | 0 | 37s |
-| Claude Sonnet | `agent-native/sonnet/` | 137/150 | 118 | 86.1% | +42.8% | 93.2% | 0 | 22s |
+| Claude Opus 5.5 | `agent-native/opus/` | 147/150 | 138 | 93.9% | +29.9% | 96.6% | 0 | 36s |
+| Claude Sonnet | `agent-native/sonnet/` | 146/150 | 127 | 87.0% | +43.7% | 93.6% | 0 | 22s |
 | Claude Fable 5.2 | `agent-native/fable/` | 150/150 | 103 | 68.7% | -2.7% | 72.4% | 0 | 31s |
-| GPT 6.2 Astra | `agent-native/astra/` | 148/150 | 123 | 83.1% | +32.4% | 88.4% | 0 | 37s |
-| GPT 6.2 Sol | `agent-native/sol/` | 148/150 | 124 | 83.8% | +41.8% | 90.4% | 0 | 40s |
+| GPT 6.2 Astra | `agent-native/astra/` | 149/150 | 124 | 83.2% | +32.6% | 88.5% | 0 | 37s |
+| GPT 6.2 Sol | `agent-native/sol/` | 149/150 | 124 | 83.2% | +41.2% | 89.8% | 0 | 40s |
 | GPT 6 Luna | `agent-native/luna/` | 149/150 | 117 | 78.5% | +53.2% | 86.7% | 0 | 57s |
 | Gemini 4 Neon | `agent-native/neon/` | 149/150 | 140 | 94.0% | +24.0% | 96.9% | 0 | 117s |
 | Gemini 4 Carbon | `agent-native/carbon/` | 137/150 | 123 | 89.8% | +23.8% | 91.8% | 8 | 275s |
@@ -18,7 +18,7 @@ _Last updated: 2026-12-16 22:40:50 UTC_
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 22:40:50 UTC_
+_Last updated: 2026-12-16 22:41:48 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
