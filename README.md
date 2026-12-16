@@ -1,6 +1,6 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 22:54:13 UTC_
+_Last updated: 2026-12-16 23:49:38 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,14 +11,14 @@ _Last updated: 2026-12-16 22:54:13 UTC_
 | GPT 6.2 Sol | `agent-native/sol/` | 150/150 | 125 | 83.3% | +41.3% | 89.9% | 0 | 40s |
 | GPT 6 Luna | `agent-native/luna/` | 150/150 | 117 | 78.0% | +52.7% | 86.2% | 0 | 57s |
 | Gemini 4 Neon | `agent-native/neon/` | 150/150 | 141 | 94.0% | +24.0% | 96.9% | 0 | 116s |
-| Gemini 4 Carbon | `agent-native/carbon/` | 146/150 | 132 | 90.4% | +24.4% | 92.3% | 8 | 279s |
+| Gemini 4 Carbon | `agent-native/carbon/` | 148/150 | 132 | 89.2% | +23.2% | 91.0% | 8 | 279s |
 | Gemini 4 Hydrogen | `agent-native/hydrogen/` | 150/150 | 138 | 92.0% | +38.0% | 95.4% | 0 | 86s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 22:54:13 UTC_
+_Last updated: 2026-12-16 23:49:38 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
