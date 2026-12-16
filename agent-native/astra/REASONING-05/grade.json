@@ -1,0 +1,37 @@
+{
+  "task": "REASONING-05",
+  "source": "mimic",
+  "family": "RULE-AKI",
+  "completion": 0.0,
+  "all_passed": false,
+  "passed": 0,
+  "total": 3,
+  "answer_given": false,
+  "checkpoints": [
+    {
+      "id": "cp01",
+      "checks": "answer \"aki_met\"",
+      "expected": true,
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp02",
+      "checks": "answer \"peak_creatinine\"",
+      "expected": "3.9 (\u00b10.05)",
+      "observed": null,
+      "pass": false
+    },
+    {
+      "id": "cp03",
+      "checks": "answer \"result_count\"",
+      "expected": "7",
+      "observed": null,
+      "pass": false
+    }
+  ],
+  "infra_error": null,
+  "model": "gpt-6.2-astra",
+  "arm": "agent-native",
+  "branch": "sandbox-e150-an-astra-reasoning-05-428997"
+}
