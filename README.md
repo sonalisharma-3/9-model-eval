@@ -1,24 +1,24 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 22:41:48 UTC_
+_Last updated: 2026-12-16 22:42:49 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | `agent-native/opus/` | 147/150 | 138 | 93.9% | +29.9% | 96.6% | 0 | 36s |
-| Claude Sonnet | `agent-native/sonnet/` | 146/150 | 127 | 87.0% | +43.7% | 93.6% | 0 | 22s |
+| Claude Opus 5.5 | `agent-native/opus/` | 150/150 | 141 | 94.0% | +30.0% | 96.7% | 0 | 35s |
+| Claude Sonnet | `agent-native/sonnet/` | 150/150 | 130 | 86.7% | +43.3% | 93.6% | 0 | 21s |
 | Claude Fable 5.2 | `agent-native/fable/` | 150/150 | 103 | 68.7% | -2.7% | 72.4% | 0 | 31s |
-| GPT 6.2 Astra | `agent-native/astra/` | 149/150 | 124 | 83.2% | +32.6% | 88.5% | 0 | 37s |
-| GPT 6.2 Sol | `agent-native/sol/` | 149/150 | 124 | 83.2% | +41.2% | 89.8% | 0 | 40s |
-| GPT 6 Luna | `agent-native/luna/` | 149/150 | 117 | 78.5% | +53.2% | 86.7% | 0 | 57s |
+| GPT 6.2 Astra | `agent-native/astra/` | 150/150 | 124 | 82.7% | +32.0% | 87.9% | 0 | 37s |
+| GPT 6.2 Sol | `agent-native/sol/` | 150/150 | 125 | 83.3% | +41.3% | 89.9% | 0 | 40s |
+| GPT 6 Luna | `agent-native/luna/` | 150/150 | 117 | 78.0% | +52.7% | 86.2% | 0 | 57s |
 | Gemini 4 Neon | `agent-native/neon/` | 149/150 | 140 | 94.0% | +24.0% | 96.9% | 0 | 117s |
 | Gemini 4 Carbon | `agent-native/carbon/` | 137/150 | 123 | 89.8% | +23.8% | 91.8% | 8 | 275s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 148/150 | 136 | 91.9% | +37.9% | 95.4% | 0 | 86s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 149/150 | 137 | 91.9% | +37.9% | 95.4% | 0 | 85s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 22:41:48 UTC_
+_Last updated: 2026-12-16 22:42:49 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
