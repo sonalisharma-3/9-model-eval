@@ -1,24 +1,24 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 21:02:39 UTC_
+_Last updated: 2026-12-16 21:03:42 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Claude Opus 5.5 | `agent-native/opus/` | 12/150 | 11 | 91.7% | +27.7% | 95.8% | 0 | 23s |
-| Claude Sonnet | `agent-native/sonnet/` | 10/150 | 8 | 80.0% | +36.7% | 85.0% | 0 | 14s |
-| Claude Fable 5.2 | `agent-native/fable/` | 10/150 | 9 | 90.0% | +18.7% | 95.0% | 0 | 13s |
-| GPT 6.2 Astra | `agent-native/astra/` | 11/150 | 10 | 90.9% | +40.2% | 95.5% | 0 | 30s |
-| GPT 6.2 Sol | `agent-native/sol/` | 9/150 | 8 | 88.9% | +46.9% | 94.4% | 0 | 41s |
-| GPT 6 Luna | `agent-native/luna/` | 9/150 | 8 | 88.9% | +63.6% | 94.4% | 0 | 30s |
-| Gemini 4 Neon | `agent-native/neon/` | 10/150 | 9 | 90.0% | +20.0% | 95.0% | 0 | 38s |
+| Claude Sonnet | `agent-native/sonnet/` | 12/150 | 10 | 83.3% | +40.0% | 87.5% | 0 | 14s |
+| Claude Fable 5.2 | `agent-native/fable/` | 12/150 | 11 | 91.7% | +20.3% | 95.8% | 0 | 12s |
+| GPT 6.2 Astra | `agent-native/astra/` | 12/150 | 11 | 91.7% | +41.0% | 95.8% | 0 | 29s |
+| GPT 6.2 Sol | `agent-native/sol/` | 10/150 | 9 | 90.0% | +48.0% | 95.0% | 0 | 41s |
+| GPT 6 Luna | `agent-native/luna/` | 11/150 | 10 | 90.9% | +65.6% | 95.5% | 0 | 30s |
+| Gemini 4 Neon | `agent-native/neon/` | 12/150 | 11 | 91.7% | +21.7% | 95.8% | 0 | 38s |
 | Gemini 4 Carbon | `agent-native/carbon/` | 5/150 | 5 | 100.0% | +34.0% | 100.0% | 0 | 101s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 8/150 | 7 | 87.5% | +33.5% | 93.8% | 0 | 33s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 12/150 | 11 | 91.7% | +37.7% | 95.8% | 0 | 33s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 21:02:39 UTC_
+_Last updated: 2026-12-16 21:03:42 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
