@@ -1,24 +1,24 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 21:30:41 UTC_
+_Last updated: 2026-12-16 21:31:44 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | `agent-native/opus/` | 62/150 | 55 | 88.7% | +24.7% | 93.5% | 0 | 28s |
-| Claude Sonnet | `agent-native/sonnet/` | 61/150 | 49 | 80.3% | +37.0% | 89.6% | 0 | 17s |
-| Claude Fable 5.2 | `agent-native/fable/` | 61/150 | 52 | 85.2% | +13.9% | 92.9% | 0 | 24s |
-| GPT 6.2 Astra | `agent-native/astra/` | 61/150 | 52 | 85.2% | +34.6% | 92.6% | 0 | 35s |
-| GPT 6.2 Sol | `agent-native/sol/` | 60/150 | 49 | 81.7% | +39.7% | 91.9% | 0 | 44s |
-| GPT 6 Luna | `agent-native/luna/` | 60/150 | 51 | 85.0% | +59.7% | 91.9% | 0 | 43s |
-| Gemini 4 Neon | `agent-native/neon/` | 60/150 | 52 | 86.7% | +16.7% | 92.8% | 0 | 77s |
-| Gemini 4 Carbon | `agent-native/carbon/` | 48/150 | 45 | 93.8% | +27.8% | 95.5% | 0 | 199s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 60/150 | 53 | 88.3% | +34.3% | 93.1% | 0 | 59s |
+| Claude Opus 5.5 | `agent-native/opus/` | 63/150 | 56 | 88.9% | +24.9% | 93.7% | 0 | 28s |
+| Claude Sonnet | `agent-native/sonnet/` | 62/150 | 50 | 80.6% | +37.3% | 89.8% | 0 | 18s |
+| Claude Fable 5.2 | `agent-native/fable/` | 64/150 | 55 | 85.9% | +14.6% | 93.2% | 0 | 24s |
+| GPT 6.2 Astra | `agent-native/astra/` | 63/150 | 54 | 85.7% | +35.0% | 92.9% | 0 | 35s |
+| GPT 6.2 Sol | `agent-native/sol/` | 63/150 | 52 | 82.5% | +40.5% | 92.3% | 0 | 43s |
+| GPT 6 Luna | `agent-native/luna/` | 62/150 | 53 | 85.5% | +60.2% | 92.2% | 0 | 43s |
+| Gemini 4 Neon | `agent-native/neon/` | 62/150 | 54 | 87.1% | +17.1% | 93.0% | 0 | 76s |
+| Gemini 4 Carbon | `agent-native/carbon/` | 49/150 | 46 | 93.9% | +27.9% | 95.6% | 0 | 196s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 61/150 | 54 | 88.5% | +34.5% | 93.2% | 0 | 60s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 21:30:41 UTC_
+_Last updated: 2026-12-16 21:31:44 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
