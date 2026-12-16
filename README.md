@@ -1,24 +1,24 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 20:58:41 UTC_
+_Last updated: 2026-12-16 20:59:37 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | `agent-native/opus/` | 1/150 | 1 | 100.0% | +36.0% | 100.0% | 0 | 9s |
-| Claude Sonnet | `agent-native/sonnet/` | 1/150 | 1 | 100.0% | +56.7% | 100.0% | 0 | 6s |
-| Claude Fable 5.2 | `agent-native/fable/` | 0/150 | 0 | 0.0% | — | 0.0% | 0 | 0s |
-| GPT 6.2 Astra | `agent-native/astra/` | 1/150 | 1 | 100.0% | +49.3% | 100.0% | 0 | 22s |
-| GPT 6.2 Sol | `agent-native/sol/` | 0/150 | 0 | 0.0% | — | 0.0% | 0 | 0s |
-| GPT 6 Luna | `agent-native/luna/` | 0/150 | 0 | 0.0% | — | 0.0% | 0 | 0s |
-| Gemini 4 Neon | `agent-native/neon/` | 1/150 | 1 | 100.0% | +30.0% | 100.0% | 0 | 18s |
+| Claude Opus 5.5 | `agent-native/opus/` | 6/150 | 5 | 83.3% | +19.3% | 91.7% | 0 | 24s |
+| Claude Sonnet | `agent-native/sonnet/` | 5/150 | 3 | 60.0% | +16.7% | 70.0% | 0 | 15s |
+| Claude Fable 5.2 | `agent-native/fable/` | 5/150 | 4 | 80.0% | +8.7% | 90.0% | 0 | 16s |
+| GPT 6.2 Astra | `agent-native/astra/` | 6/150 | 5 | 83.3% | +32.7% | 91.7% | 0 | 28s |
+| GPT 6.2 Sol | `agent-native/sol/` | 2/150 | 1 | 50.0% | +8.0% | 75.0% | 0 | 27s |
+| GPT 6 Luna | `agent-native/luna/` | 3/150 | 2 | 66.7% | +41.3% | 83.3% | 0 | 27s |
+| Gemini 4 Neon | `agent-native/neon/` | 3/150 | 3 | 100.0% | +30.0% | 100.0% | 0 | 26s |
 | Gemini 4 Carbon | `agent-native/carbon/` | 0/150 | 0 | 0.0% | — | 0.0% | 0 | 0s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 0/150 | 0 | 0.0% | — | 0.0% | 0 | 0s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 2/150 | 2 | 100.0% | +46.0% | 100.0% | 0 | 27s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 20:58:41 UTC_
+_Last updated: 2026-12-16 20:59:37 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
