@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "plan_id": null,
+    "member_id": null,
+    "status": "The patient search and inbox stayed on Loading. I could not verify the coverage details or send the portal reply."
+  },
+  "finalText": "{\"plan_id\":null,\"member_id\":null,\"status\":\"The patient search and inbox stayed on Loading. I could not verify the coverage details or send the portal reply.\"}"
+}

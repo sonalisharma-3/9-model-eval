@@ -1,0 +1,1 @@
+{"admin_count":null,"first_date":null,"error":"The EHR stayed on Loading and the Pharmacy app did not open. I could not verify the MAR or create the follow-up task."}

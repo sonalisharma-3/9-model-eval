@@ -1,0 +1,1 @@
+{"heart_rate":null,"prior_ecg_count":null,"error":"The EHR patient search remained on Loading and Monitoring displayed no studies. The ECG could not be reviewed and no interpretation was saved."}

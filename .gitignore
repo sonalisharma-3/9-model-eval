@@ -1,0 +1,9 @@
+*.png
+*.jpg
+*.jpeg
+*.webp
+playwright/
+.playwright-mcp/
+.DS_Store
+node_modules/
+*.lock

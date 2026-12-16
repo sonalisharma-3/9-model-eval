@@ -1,0 +1,1 @@
+{"atrial_fibrillation":null,"heart_rate":null,"error":"The patient chart stayed on Loading, so I could not verify the ECG."}

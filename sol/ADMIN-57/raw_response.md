@@ -1,0 +1,1 @@
+{"plan_id":null,"member_id":null,"error":"The EHR stayed on Loading after a reload and patient search. I could not verify coverage or send the portal reply."}

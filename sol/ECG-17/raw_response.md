@@ -1,0 +1,1 @@
+{"error":"The EHR remained on Loading after reopening it as Physician. I could not access the ECG or verify its measurements."}

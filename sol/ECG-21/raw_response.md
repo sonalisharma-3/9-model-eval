@@ -1,0 +1,1 @@
+{"heart_rate":null,"prior_ecg_count":null,"error":"The EHR remained on Loading. I could not review the ECGs or save a preliminary interpretation."}

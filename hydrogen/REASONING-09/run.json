@@ -1,0 +1,32 @@
+{
+  "task": "REASONING-09",
+  "category": "REASONING",
+  "family": "RULE-AKI",
+  "role": "physician",
+  "arm": "baseline",
+  "model": "gemini-4-hydrogen-medium",
+  "model_key": "hydrogen",
+  "auth_mode": "api",
+  "base": "http://localhost:5200",
+  "branch": "sandbox-e150-hydrogen-reasoning-09-18c56e",
+  "started": "2026-12-16T18:08:08.066Z",
+  "setup": "branch sandbox-e150-hydrogen-reasoning-09-18c56e ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "timedOut": true,
+  "exit": null,
+  "seconds": 1200,
+  "turns": null,
+  "quota_hit": false,
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 28,
+    "browser_click": 19,
+    "browser_type": 3,
+    "browser_wait_for": 8,
+    "browser_take_screenshot": 34,
+    "browser_mouse_click_xy": 12,
+    "browser_mouse_move_xy": 4,
+    "browser_mouse_wheel": 25
+  },
+  "tool_calls_total": 134,
+  "answer_parsed": false
+}
