@@ -1,24 +1,24 @@
 # Agent Health Record (`agent-health-record-v2-dec16`) — 150 Held-Out Tasks
 
-_Last updated: 2026-12-16 22:17:40 UTC_
+_Last updated: 2026-12-16 22:18:43 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Δ vs GUI | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.5 | `agent-native/opus/` | 135/150 | 113 | 83.7% | +19.7% | 86.7% | 0 | 30s |
-| Claude Sonnet | `agent-native/sonnet/` | 136/150 | 107 | 78.7% | +35.3% | 85.0% | 0 | 18s |
-| Claude Fable 5.2 | `agent-native/fable/` | 135/150 | 99 | 73.3% | +2.0% | 77.5% | 0 | 28s |
-| GPT 6.2 Astra | `agent-native/astra/` | 134/150 | 107 | 79.9% | +29.2% | 85.7% | 0 | 33s |
-| GPT 6.2 Sol | `agent-native/sol/` | 134/150 | 106 | 79.1% | +37.1% | 85.9% | 0 | 35s |
-| GPT 6 Luna | `agent-native/luna/` | 134/150 | 105 | 78.4% | +53.0% | 86.3% | 0 | 39s |
-| Gemini 4 Neon | `agent-native/neon/` | 132/150 | 123 | 93.2% | +23.2% | 96.5% | 0 | 90s |
+| Claude Opus 5.5 | `agent-native/opus/` | 136/150 | 114 | 83.8% | +19.8% | 86.8% | 0 | 30s |
+| Claude Sonnet | `agent-native/sonnet/` | 137/150 | 108 | 78.8% | +35.5% | 85.2% | 0 | 19s |
+| Claude Fable 5.2 | `agent-native/fable/` | 137/150 | 99 | 72.3% | +0.9% | 76.4% | 0 | 28s |
+| GPT 6.2 Astra | `agent-native/astra/` | 136/150 | 109 | 80.1% | +29.5% | 85.9% | 0 | 33s |
+| GPT 6.2 Sol | `agent-native/sol/` | 135/150 | 107 | 79.3% | +37.3% | 86.0% | 0 | 35s |
+| GPT 6 Luna | `agent-native/luna/` | 136/150 | 106 | 77.9% | +52.6% | 86.2% | 0 | 39s |
+| Gemini 4 Neon | `agent-native/neon/` | 134/150 | 125 | 93.3% | +23.3% | 96.6% | 0 | 90s |
 | Gemini 4 Carbon | `agent-native/carbon/` | 130/150 | 116 | 89.2% | +23.2% | 91.3% | 8 | 267s |
-| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 133/150 | 122 | 91.7% | +37.7% | 95.6% | 0 | 65s |
+| Gemini 4 Hydrogen | `agent-native/hydrogen/` | 134/150 | 123 | 91.8% | +37.8% | 95.6% | 0 | 65s |
 
 ---
 
 # Baseline GUI Evaluation Scores (150 Held-Out Tasks)
 
-_Last updated: 2026-12-16 22:17:40 UTC_
+_Last updated: 2026-12-16 22:18:43 UTC_
 
 | Model | Subfolder | Graded / 150 | Passed | Success % | Completion % | Timed Out | Avg Sec |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
