@@ -6,7 +6,7 @@ _Last updated: 2026-12-17 08:36:46 UTC_
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Claude Opus 5.5 | `agent-native/opus/` | 150/150 | 141 | 94.0% | +30.0% | 96.7% | 0 | 35s |
 | Claude Sonnet | `agent-native/sonnet/` | 150/150 | 130 | 86.7% | +43.3% | 93.6% | 0 | 21s |
-| Claude Fable 5.2 | `agent-native/fable/` | 114/150 | 103 | 90.4% | +19.0% | 95.3% | 0 | 38s |
+| Claude Fable 5.2 | `agent-native/fable/` | 150/150 | 138 | 92.0% | +20.7% | 96.2% | 0 | 35s |
 | GPT 6.2 Astra | `agent-native/astra/` | 150/150 | 134 | 89.3% | +34.7% | 95.0% | 0 | 38s |
 | GPT 6.2 Sol | `agent-native/sol/` | 150/150 | 132 | 88.0% | +28.7% | 94.6% | 0 | 41s |
 | GPT 6 Luna | `agent-native/luna/` | 150/150 | 123 | 82.0% | +56.7% | 92.1% | 0 | 57s |
