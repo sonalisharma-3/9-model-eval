@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-carbon-reasoning-77-1db143 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-carbon-reasoning-77-1db143 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-carbon-reasoning-77-fe9610 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-carbon-reasoning-77-fe9610 on every address.
 
 TASK REASONING-77 (role: pharmacist)
 Patient N931655 (Personal history of malignant neoplasm of large intestine): how many doses of "Furosemide (Lasix)" were actually given (completed on the MAR, not held or missed)? Also give the dates of the first and last given dose (UTC, YYYY-MM-DD).

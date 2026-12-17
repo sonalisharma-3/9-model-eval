@@ -1,1 +1,1 @@
-{"ecg_count":null,"first_ecg_date":null,"latest_ecg_date":null,"error":"The patient list stayed on Loading, so I could not verify the ECG records."}
+{"ecg_count":9,"first_ecg_date":"2154-02-05","latest_ecg_date":"2154-08-03"}

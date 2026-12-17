@@ -1,1 +1,1 @@
-{"heart_rate":null,"qrs_ms":null,"qtc_ms":null,"qtc_prolonged":null,"error":"The EHR patient search stayed on Loading after a reload and retry, so I could not open the ECG or verify its measurements."}
+{"heart_rate":127,"qrs_ms":92,"qtc_ms":405,"qtc_prolonged":false}

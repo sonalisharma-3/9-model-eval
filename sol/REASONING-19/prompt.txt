@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sol-reasoning-19-6a93bb (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sol-reasoning-19-6a93bb on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sol-reasoning-19-fa4406 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sol-reasoning-19-fa4406 on every address.
 
 TASK REASONING-19 (role: physician)
 Patient N931664 (Personal history of tobacco use): for the hospital stay from 2129-05-22 to 2129-05-23 (UTC dates, inclusive; use every result timed inside those days), apply this rule: hyperkalemia: any serum potassium (lab name "Potassium", not whole blood or urine) above 5.5 mEq/L. Is the rule met? Also give the max potassium in that window (mEq/L) and how many of those results fall in the window.

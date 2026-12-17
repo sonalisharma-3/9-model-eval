@@ -6,21 +6,19 @@
   "arm": "agent-native",
   "model": "gemini-4-carbon-medium",
   "model_key": "carbon",
-  "auth_mode": "api",
+  "auth_mode": "subscription",
   "base": "http://localhost:5350",
-  "branch": "sandbox-e150-an-carbon-ecg-10-91a707",
-  "started": "2026-12-16T21:27:49.636Z",
-  "setup": "branch sandbox-e150-an-carbon-ecg-10-91a707 ready: hid 72 records made by earlier runs, restored 17 records they changed",
-  "exit": 1,
-  "seconds": 358,
-  "turns": null,
+  "branch": "sandbox-e150-an-carbon-ecg-10-57e728",
+  "started": "2026-12-17T04:44:17.194Z",
+  "setup": "branch sandbox-e150-an-carbon-ecg-10-57e728 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 105,
+  "turns": 1,
   "quota_hit": false,
   "tool_calls": {
-    "patient_resolve": 1,
-    "ecg_list_and_triage": 1,
-    "workspace_read": 2,
-    "records_inspect": 1
+    "read_file": 7,
+    "call_mcp_tool": 2
   },
-  "tool_calls_total": 5,
+  "tool_calls_total": 9,
   "answer_parsed": false
 }

@@ -1,1 +1,1 @@
-{"admin_count":null,"first_date":null,"error":"The EHR stayed on Loading… after retrying. I could not verify the MAR or create the pharmacy follow-up task."}
+{"admin_count":2,"first_date":"2153-09-21"}

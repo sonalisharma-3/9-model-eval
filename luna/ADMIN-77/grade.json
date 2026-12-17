@@ -12,14 +12,14 @@
       "id": "cp01",
       "checks": "answer \"plan_id\"",
       "expected": "PLAN1 or Plan 1 (Medicare Advantage)",
-      "observed": "unavailable (EHR remained on Loading\u2026)",
+      "observed": "",
       "pass": false
     },
     {
       "id": "cp02",
       "checks": "answer \"member_id\"",
       "expected": "107082556",
-      "observed": "unavailable (EHR remained on Loading\u2026; portal reply not sent)",
+      "observed": "",
       "pass": false
     },
     {
@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gpt-6-luna",
   "arm": "baseline",
-  "branch": "sandbox-e150-luna-admin-77-fec352"
+  "branch": "sandbox-e150-luna-admin-77-d0cf8d"
 }

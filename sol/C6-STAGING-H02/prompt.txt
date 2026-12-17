@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-sol-c6-staging-h02-51ccf1 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sol-c6-staging-h02-51ccf1 on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-sol-c6-staging-h02-349685 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-sol-c6-staging-h02-349685 on every address.
 
 TASK C6-STAGING-H02 (role: physician)
 Patient N931699: determine the chronic kidney disease stage. CKD stage: CKD-EPI 2021 (race-free) eGFR from the creatinine closest to the most recent urine albumin/creatinine ratio (within 2 days); age at that creatinine; G1-G5 and A1-A3 (ACR <30, 30-300, >300 mg/g).

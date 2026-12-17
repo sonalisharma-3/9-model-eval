@@ -1,1 +1,1 @@
-{"ecg_count":null,"first_ecg_date":null,"latest_ecg_date":null,"error":"The physician EHR stayed on Loading, so I could not verify the ECG records for patient N931659."}
+{"ecg_count":5,"first_ecg_date":"2189-08-27","latest_ecg_date":"2189-09-12"}

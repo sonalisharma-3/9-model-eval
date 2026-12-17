@@ -5,8 +5,8 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-reasoning-91-8aa992 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-reasoning-91-8aa992 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-reasoning-91-8aa992" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-reasoning-91-a4a663 (sign in with "Try as" pharmacist; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-reasoning-91-a4a663 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-reasoning-91-a4a663" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
 
 TASK REASONING-91 (role: pharmacist)
 Patient N931664 (Personal history of tobacco use): stewardship review of "Potassium Chloride". How many doses were actually given (completed on the MAR) and on what date was the first one given (UTC, YYYY-MM-DD)? Then create a pharmacy follow-up task about this drug for the patient.

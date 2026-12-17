@@ -6,21 +6,20 @@
   "arm": "baseline",
   "model": "gpt-6.2-sol",
   "model_key": "sol",
-  "auth_mode": "api",
+  "auth_mode": "subscription",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-sol-admin-69-5c665f",
-  "started": "2026-12-16T08:47:56.098Z",
-  "setup": "branch sandbox-e150-sol-admin-69-5c665f ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "branch": "sandbox-e150-sol-admin-69-470762",
+  "started": "2026-12-17T04:40:23.090Z",
+  "setup": "branch sandbox-e150-sol-admin-69-470762 ready: hid 72 records made by earlier runs, restored 17 records they changed",
   "exit": 0,
-  "seconds": 373,
+  "seconds": 81,
   "quota_hit": false,
   "tool_calls": {
-    "browser_navigate": 2,
-    "browser_snapshot": 31,
-    "browser_click": 8,
-    "browser_type": 3,
-    "browser_wait_for": 1
+    "browser_navigate": 1,
+    "browser_snapshot": 25,
+    "browser_click": 17,
+    "browser_type": 3
   },
-  "tool_calls_total": 45,
+  "tool_calls_total": 46,
   "answer_parsed": true
 }

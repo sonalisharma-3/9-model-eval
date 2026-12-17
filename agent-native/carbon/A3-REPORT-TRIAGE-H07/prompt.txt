@@ -5,8 +5,8 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-a3-report-triage-h07-d845e6 (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-a3-report-triage-h07-d845e6 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-a3-report-triage-h07-d845e6" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-a3-report-triage-h07-4e8ea9 (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-a3-report-triage-h07-4e8ea9 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-a3-report-triage-h07-4e8ea9" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
 
 TASK A3-REPORT-TRIAGE-H07 (role: radiologist)
 Triage every chest radiograph report on file in the imaging system for patient N931755: classify each report as normal, abnormal (known or

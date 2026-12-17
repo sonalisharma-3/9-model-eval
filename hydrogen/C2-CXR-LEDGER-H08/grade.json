@@ -2,11 +2,11 @@
   "task": "C2-CXR-LEDGER-H08",
   "source": "heldout",
   "family": "C2-CXR-LEDGER",
-  "completion": 0.0,
+  "completion": 0.6667,
   "all_passed": false,
-  "passed": 0,
+  "passed": 2,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
@@ -14,26 +14,28 @@
       "expected": [
         "central_venous_catheter"
       ],
-      "observed": [],
-      "pass": false
+      "observed": [
+        "central_venous_catheter"
+      ],
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "number of regions of abnormality",
       "expected": 3,
-      "observed": null,
+      "observed": 2.0,
       "pass": false
     },
     {
       "id": "cp03",
       "checks": "urgent",
       "expected": false,
-      "observed": null,
-      "pass": false
+      "observed": false,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gemini-4-hydrogen-medium",
   "arm": "baseline",
-  "branch": "sandbox-e150-hydrogen-c2-cxr-ledger-h08-44a5a0"
+  "branch": "sandbox-e150-hydrogen-c2-cxr-ledger-h08-c35a4b"
 }

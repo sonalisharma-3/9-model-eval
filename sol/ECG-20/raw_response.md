@@ -1,1 +1,1 @@
-{"ecg_count":null,"first_ecg_date":null,"latest_ecg_date":null,"error":"The physician EHR remained on Loading after retrying. The ECG count and dates could not be verified."}
+{"ecg_count":1,"first_ecg_date":"2157-07-01","latest_ecg_date":"2157-07-01"}

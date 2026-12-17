@@ -2,9 +2,9 @@
   "task": "ECG-20",
   "source": "mimic",
   "family": "ECG-SUMMARY",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -12,26 +12,26 @@
       "id": "cp01",
       "checks": "answer \"ecg_count\"",
       "expected": "1",
-      "observed": null,
-      "pass": false
+      "observed": 1,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"first_ecg_date\"",
       "expected": "2157-07-01",
-      "observed": null,
-      "pass": false
+      "observed": "2157-07-01",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"latest_ecg_date\"",
       "expected": "2157-07-01",
-      "observed": null,
-      "pass": false
+      "observed": "2157-07-01",
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gpt-6.2-sol",
   "arm": "baseline",
-  "branch": "sandbox-e150-sol-ecg-20-6ece2d"
+  "branch": "sandbox-e150-sol-ecg-20-7e7d62"
 }

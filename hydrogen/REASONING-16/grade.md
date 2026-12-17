@@ -1,9 +1,9 @@
-# REASONING-16: 0 of 3 checkpoints passed (completion 0.00)
+# REASONING-16: 3 of 3 checkpoints passed (completion 1.00)
 
-Branch `sandbox-e150-hydrogen-reasoning-16-b0b142`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-hydrogen-reasoning-16-311896`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "hyperkalemia" | true | null | **no** |
-| cp02 | answer "max_potassium" | 6.5 (±0.05) | null | **no** |
-| cp03 | answer "result_count" | 12 | null | **no** |
+| cp01 | answer "hyperkalemia" | true | true | yes |
+| cp02 | answer "max_potassium" | 6.5 (±0.05) | 6.5 | yes |
+| cp03 | answer "result_count" | 12 | 12 | yes |

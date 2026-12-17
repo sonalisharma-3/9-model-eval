@@ -2,9 +2,9 @@
   "task": "REASONING-91",
   "source": "mimic",
   "family": "D3-PHARMACY-MAR",
-  "completion": 0.0,
+  "completion": 0.6667,
   "all_passed": false,
-  "passed": 0,
+  "passed": 2,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -12,15 +12,15 @@
       "id": "cp01",
       "checks": "answer \"admin_count\"",
       "expected": "6",
-      "observed": null,
-      "pass": false
+      "observed": 6,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"first_date\"",
       "expected": "2130-10-27",
-      "observed": null,
-      "pass": false
+      "observed": "2130-10-27",
+      "pass": true
     },
     {
       "id": "cp03",
@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gpt-6.2-sol",
   "arm": "baseline",
-  "branch": "sandbox-e150-sol-reasoning-91-797cba"
+  "branch": "sandbox-e150-sol-reasoning-91-6ea50b"
 }

@@ -1,1 +1,1 @@
-{"admin_count":null,"first_date":null,"error":"The patient record remained on the loading screen after retrying. I could not verify the MAR or create the pharmacy follow-up task."}
+{"admin_count":3,"first_date":"2153-09-19"}

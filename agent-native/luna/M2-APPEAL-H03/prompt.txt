@@ -5,8 +5,8 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5350/?branch=sandbox-e150-an-luna-m2-appeal-h03-1005d4 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-an-luna-m2-appeal-h03-1005d4 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-luna-m2-appeal-h03-1005d4" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-luna-m2-appeal-h03-f15924 (sign in with "Try as" billing; the run is locked to that role). Keep ?branch=sandbox-e150-an-luna-m2-appeal-h03-f15924 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-luna-m2-appeal-h03-f15924" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
 
 TASK M2-APPEAL-H03 (role: billing)
 The inpatient admission of patient N931653 beginning 2137-10-09 was denied by the insurer for missing precertification (authorization AU6CFCAB13).

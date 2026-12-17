@@ -1,1 +1,1 @@
-{"hyperkalemia":null,"max_potassium":null,"result_count":null,"error":"The EHR remained on Loading after retrying the patient search, so I could not verify the potassium results."}
+{"hyperkalemia":false,"max_potassium":4.4,"result_count":2}

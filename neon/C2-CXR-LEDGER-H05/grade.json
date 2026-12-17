@@ -2,11 +2,11 @@
   "task": "C2-CXR-LEDGER-H05",
   "source": "heldout",
   "family": "C2-CXR-LEDGER",
-  "completion": 0.0,
+  "completion": 0.3333,
   "all_passed": false,
-  "passed": 0,
+  "passed": 1,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
@@ -17,26 +17,31 @@
         "enteric_tube",
         "picc"
       ],
-      "observed": [],
+      "observed": [
+        "central_venous_catheter",
+        "endotracheal_tube",
+        "enteric_tube",
+        "swan_ganz"
+      ],
       "pass": false
     },
     {
       "id": "cp02",
       "checks": "number of regions of abnormality",
       "expected": 3,
-      "observed": null,
+      "observed": 8.0,
       "pass": false
     },
     {
       "id": "cp03",
       "checks": "urgent",
       "expected": false,
-      "observed": null,
-      "pass": false
+      "observed": false,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gemini-4-neon-medium",
   "arm": "baseline",
-  "branch": "sandbox-e150-neon-c2-cxr-ledger-h05-4a4548"
+  "branch": "sandbox-e150-neon-c2-cxr-ledger-h05-c21350"
 }

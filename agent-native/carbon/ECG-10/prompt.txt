@@ -5,8 +5,8 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-ecg-10-91a707 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-ecg-10-91a707 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-ecg-10-91a707" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-ecg-10-57e728 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-ecg-10-57e728 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-ecg-10-57e728" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
 
 TASK ECG-10 (role: physician)
 Patient N931642 (Chronic respiratory failure): open the ECG recorded 2178-07-04 02:46 (UTC) and read the machine measurements: heart rate (beats/min), QRS duration (ms) and QTc (ms). Is the QTc prolonged by the rule QTc > 470 ms?

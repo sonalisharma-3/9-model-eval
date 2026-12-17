@@ -1,9 +1,9 @@
-# REASONING-84: 0 of 3 checkpoints passed (completion 0.00)
+# REASONING-84: 3 of 3 checkpoints passed (completion 1.00)
 
-Branch `sandbox-e150-hydrogen-reasoning-84-5f60d2`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-hydrogen-reasoning-84-63c1ff`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "ordered" | true | null | **no** |
-| cp02 | answer "drug_order_count" | 5 | null | **no** |
-| cp03 | answer "mar_admin_count" | 2 | null | **no** |
+| cp01 | answer "ordered" | true | true | yes |
+| cp02 | answer "drug_order_count" | 5 | 5 | yes |
+| cp03 | answer "mar_admin_count" | 2 | 2 | yes |

@@ -1,1 +1,1 @@
-{"heart_rate":null,"qrs_ms":null,"qtc_ms":null,"qtc_prolonged":null,"error":"The EHR remained on Loading…, so the requested ECG measurements could not be verified."}
+{"heart_rate":86,"qrs_ms":80,"qtc_ms":496,"qtc_prolonged":true}

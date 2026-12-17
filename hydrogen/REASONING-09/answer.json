@@ -1,4 +1,8 @@
 {
-  "answer": null,
-  "finalText": ""
+  "answer": {
+    "aki_met": true,
+    "peak_creatinine": 1.1,
+    "result_count": 4
+  },
+  "finalText": "{\"aki_met\": true, \"peak_creatinine\": 1.1, \"result_count\": 4}\n"
 }

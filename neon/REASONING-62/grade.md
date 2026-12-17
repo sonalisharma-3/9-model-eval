@@ -1,9 +1,9 @@
-# REASONING-62: 0 of 3 checkpoints passed (completion 0.00)
+# REASONING-62: 3 of 3 checkpoints passed (completion 1.00)
 
-Branch `sandbox-e150-neon-reasoning-62-16a5e6`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-neon-reasoning-62-a338c9`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "admin_count" | 2 | null | **no** |
-| cp02 | answer "first_date" | 2185-06-16 | null | **no** |
-| cp03 | answer "last_date" | 2185-06-17 | null | **no** |
+| cp01 | answer "admin_count" | 2 | 2 | yes |
+| cp02 | answer "first_date" | 2185-06-16 | 2185-06-16 | yes |
+| cp03 | answer "last_date" | 2185-06-17 | 2185-06-17 | yes |

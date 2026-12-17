@@ -1,1 +1,1 @@
-{"admin_count":null,"first_date":null,"last_date":null,"error":"The EHR stayed on Loading after retries, so I could not verify the MAR."}
+{"admin_count":56,"first_date":"2187-02-11","last_date":"2187-02-17"}

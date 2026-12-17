@@ -40,5 +40,5 @@
   "infra_error": null,
   "model": "gemini-4-carbon-medium",
   "arm": "agent-native",
-  "branch": "sandbox-e150-an-carbon-ecg-10-91a707"
+  "branch": "sandbox-e150-an-carbon-ecg-10-57e728"
 }

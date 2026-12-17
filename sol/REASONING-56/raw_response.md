@@ -1,1 +1,1 @@
-{"admin_count":null,"first_date":null,"last_date":null,"error":"The patient chart remained on Loading, and the Pharmacy window did not display the MAR. The dose count and dates could not be verified."}
+{"admin_count":2,"first_date":"2185-06-16","last_date":"2185-06-17"}

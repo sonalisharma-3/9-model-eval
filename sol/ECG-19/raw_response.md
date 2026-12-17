@@ -1,1 +1,1 @@
-{"ecg_count":null,"first_ecg_date":null,"latest_ecg_date":null,"error":"The EHR patient list remained on Loading, so the ECG count and dates could not be verified."}
+{"ecg_count":2,"first_ecg_date":"2140-03-22","latest_ecg_date":"2140-03-25"}

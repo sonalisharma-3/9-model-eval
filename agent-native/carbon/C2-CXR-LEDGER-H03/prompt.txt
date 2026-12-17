@@ -5,8 +5,8 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-c2-cxr-ledger-h03-4d7981 (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-c2-cxr-ledger-h03-4d7981 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-c2-cxr-ledger-h03-4d7981" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-carbon-c2-cxr-ledger-h03-5a2e91 (sign in with "Try as" radiologist; the run is locked to that role). Keep ?branch=sandbox-e150-an-carbon-c2-cxr-ledger-h03-5a2e91 on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-carbon-c2-cxr-ledger-h03-5a2e91" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
 
 TASK C2-CXR-LEDGER-H03 (role: radiologist)
 Patient N931772 has 18 chest radiographs (an ICU course). The two newest (accessions CXP39558017, CXP39558018) have no report. For the NEWEST film: list every

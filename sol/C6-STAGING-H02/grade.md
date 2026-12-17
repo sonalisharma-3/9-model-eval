@@ -1,6 +1,6 @@
 # C6-STAGING-H02: 0 of 2 checkpoints passed (completion 0.00)
 
-Branch `sandbox-e150-sol-c6-staging-h02-51ccf1`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-sol-c6-staging-h02-349685`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|

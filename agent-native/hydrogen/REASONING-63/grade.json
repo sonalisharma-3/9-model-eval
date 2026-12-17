@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gemini-4-hydrogen-medium",
   "arm": "agent-native",
-  "branch": "sandbox-e150-an-hydrogen-reasoning-63-24e53a"
+  "branch": "sandbox-e150-an-hydrogen-reasoning-63-f7ded0"
 }

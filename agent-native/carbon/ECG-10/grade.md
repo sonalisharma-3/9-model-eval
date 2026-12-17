@@ -1,6 +1,6 @@
 # ECG-10: 0 of 4 checkpoints passed (completion 0.00)
 
-Branch `sandbox-e150-an-carbon-ecg-10-91a707`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-an-carbon-ecg-10-57e728`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|

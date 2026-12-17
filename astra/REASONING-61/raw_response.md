@@ -1,1 +1,1 @@
-{"admin_count":null,"first_date":null,"error":"The patient chart remained on Loading. I could not verify the MAR or create the pharmacy follow-up task."}
+{"admin_count":2,"first_date":"2145-09-29"}

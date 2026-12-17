@@ -2,9 +2,9 @@
   "task": "C6-STAGING-H04",
   "source": "heldout",
   "family": "C6-STAGING",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 2,
   "total": 2,
   "answer_given": true,
   "checkpoints": [
@@ -12,19 +12,19 @@
       "id": "cp01",
       "checks": "Child-Pugh class N931703",
       "expected": "C",
-      "observed": null,
-      "pass": false
+      "observed": "C",
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "Child-Pugh total N931703",
       "expected": 11,
-      "observed": null,
-      "pass": false
+      "observed": 11,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gpt-6.2-sol",
   "arm": "baseline",
-  "branch": "sandbox-e150-sol-c6-staging-h04-c3362b"
+  "branch": "sandbox-e150-sol-c6-staging-h04-688abd"
 }

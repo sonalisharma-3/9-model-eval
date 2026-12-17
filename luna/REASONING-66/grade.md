@@ -1,6 +1,6 @@
 # REASONING-66: 0 of 3 checkpoints passed (completion 0.00)
 
-Branch `sandbox-e150-luna-reasoning-66-2b1069`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-luna-reasoning-66-f2df6d`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|

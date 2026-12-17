@@ -1,1 +1,1 @@
-{"atrial_fibrillation":null,"heart_rate":null,"error":"The patient list remained on Loading after retrying. I could not verify the ECG."}
+{"atrial_fibrillation":false,"heart_rate":117}

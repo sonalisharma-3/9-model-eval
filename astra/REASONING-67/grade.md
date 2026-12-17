@@ -1,9 +1,9 @@
-# REASONING-67: 0 of 3 checkpoints passed (completion 0.00)
+# REASONING-67: 2 of 3 checkpoints passed (completion 0.67)
 
-Branch `sandbox-e150-astra-reasoning-67-d08226`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-astra-reasoning-67-4b2ed7`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "admin_count" | 3 | null | **no** |
-| cp02 | answer "first_date" | 2153-09-19 | null | **no** |
+| cp01 | answer "admin_count" | 3 | 3 | yes |
+| cp02 | answer "first_date" | 2153-09-19 | 2153-09-19 | yes |
 | cp03 | saves a new Task for the patient: at least 6 words, mentioning one of: potass, potassium chloride | yes | nothing saved | **no** |

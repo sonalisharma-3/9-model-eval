@@ -1,1 +1,1 @@
-{"heart_rate":null,"prior_ecg_count":null,"error":"The patient chart remained on Loading. I could not verify either value or save the preliminary interpretation."}
+{"heart_rate":96,"prior_ecg_count":2}

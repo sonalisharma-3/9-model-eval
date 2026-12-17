@@ -5,8 +5,8 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5350/?branch=sandbox-e150-an-astra-ecg-83-0a0372 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-astra-ecg-83-0a0372 on every address.
-You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-astra-ecg-83-0a0372" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
+Hospital website: http://localhost:5350/?branch=sandbox-e150-an-astra-ecg-83-c79bfa (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-an-astra-ecg-83-c79bfa on every address.
+You also have the Agent Health Record MCP tools (server "agentnative", 78 tools; the branch "sandbox-e150-an-astra-ecg-83-c79bfa" is already bound on the URL). Prefer these fast structured MCP tools first, and use the website where needed.
 
 TASK ECG-83 (role: physician)
 Patient N931725 (Hypovolemic shock): open the ECG recorded 2146-07-02 01:26 (UTC). Does the machine interpretation report atrial fibrillation? Also give the machine-measured heart rate (beats/min).

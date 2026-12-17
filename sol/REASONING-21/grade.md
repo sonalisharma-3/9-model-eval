@@ -1,9 +1,9 @@
-# REASONING-21: 0 of 3 checkpoints passed (completion 0.00)
+# REASONING-21: 3 of 3 checkpoints passed (completion 1.00)
 
-Branch `sandbox-e150-sol-reasoning-21-653fd5`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-sol-reasoning-21-6e21cf`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "hyperkalemia" | false | null | **no** |
-| cp02 | answer "max_potassium" | 4.4 (±0.05) | null | **no** |
-| cp03 | answer "result_count" | 2 | null | **no** |
+| cp01 | answer "hyperkalemia" | false | false | yes |
+| cp02 | answer "max_potassium" | 4.4 (±0.05) | 4.4 | yes |
+| cp03 | answer "result_count" | 2 | 2 | yes |

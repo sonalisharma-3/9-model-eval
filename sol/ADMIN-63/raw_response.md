@@ -1,1 +1,1 @@
-{"plan_id":null,"member_id":null,"error":"The billing workspace stayed on Loading. I could not verify coverage or send the portal reply."}
+{"plan_id":"Plan 2 (Medicaid managed care)","member_id":"408836716"}

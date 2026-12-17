@@ -2,36 +2,36 @@
   "task": "REASONING-50",
   "source": "mimic",
   "family": "RULE-HYPONA",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 3,
   "total": 3,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "answer \"hyponatremia\"",
       "expected": true,
-      "observed": null,
-      "pass": false
+      "observed": true,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"min_sodium\"",
       "expected": "126 (\u00b10.05)",
-      "observed": null,
-      "pass": false
+      "observed": 126,
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "answer \"result_count\"",
       "expected": "30",
-      "observed": null,
-      "pass": false
+      "observed": 30,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gpt-6.2-astra",
   "arm": "baseline",
-  "branch": "sandbox-e150-astra-reasoning-50-1fe35e"
+  "branch": "sandbox-e150-astra-reasoning-50-1bd03e"
 }

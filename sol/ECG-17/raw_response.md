@@ -1,1 +1,1 @@
-{"error":"The EHR remained on Loading after reopening it as Physician. I could not access the ECG or verify its measurements."}
+{"heart_rate":62,"qrs_ms":80,"qtc_ms":474,"qtc_prolonged":true}

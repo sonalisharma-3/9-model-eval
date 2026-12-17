@@ -1,4 +1,9 @@
 {
-  "answer": null,
-  "finalText": ""
+  "answer": {
+    "heart_rate": 62,
+    "qrs_ms": 80,
+    "qtc_ms": 474,
+    "qtc_prolonged": true
+  },
+  "finalText": "{\"heart_rate\": 62, \"qrs_ms\": 80, \"qtc_ms\": 474, \"qtc_prolonged\": true}\n"
 }

@@ -2,43 +2,43 @@
   "task": "M2-APPEAL-H04",
   "source": "heldout",
   "family": "M2-APPEAL",
-  "completion": 0.0,
-  "all_passed": false,
-  "passed": 0,
+  "completion": 1.0,
+  "all_passed": true,
+  "passed": 4,
   "total": 4,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "emergency exception applies",
       "expected": true,
-      "observed": null,
-      "pass": false
+      "observed": true,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "ED arrival time",
       "expected": "2178-07-03 21:39",
-      "observed": null,
-      "pass": false
+      "observed": "2178-07-03T21:39:00Z",
+      "pass": true
     },
     {
       "id": "cp03",
       "checks": "appeal of AU0B4CA095 warranted only if the exception applies",
       "expected": true,
-      "observed": null,
-      "pass": false
+      "observed": true,
+      "pass": true
     },
     {
       "id": "cp04",
       "checks": "cites 42 CFR 422.113",
       "expected": "cited",
-      "observed": false,
-      "pass": false
+      "observed": true,
+      "pass": true
     }
   ],
   "infra_error": null,
   "model": "gpt-6.2-astra",
   "arm": "agent-native",
-  "branch": "sandbox-e150-an-astra-m2-appeal-h04-26d9a1"
+  "branch": "sandbox-e150-an-astra-m2-appeal-h04-b5d350"
 }

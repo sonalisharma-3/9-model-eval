@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gpt-6-luna",
   "arm": "baseline",
-  "branch": "sandbox-e150-luna-reasoning-66-2b1069"
+  "branch": "sandbox-e150-luna-reasoning-66-f2df6d"
 }

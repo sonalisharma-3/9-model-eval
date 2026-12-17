@@ -1,1 +1,1 @@
-{"plan_id":null,"member_id":null,"error":"The patient and billing screens stayed on Loading. I could not verify coverage or send the portal reply."}
+{"plan_id":"Plan 3 (Commercial (employer))","member_id":"668493855"}

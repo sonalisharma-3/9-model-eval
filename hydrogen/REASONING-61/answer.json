@@ -1,4 +1,7 @@
 {
-  "answer": null,
-  "finalText": ""
+  "answer": {
+    "admin_count": 2,
+    "first_date": "2145-09-29"
+  },
+  "finalText": "{\"admin_count\": 2, \"first_date\": \"2145-09-29\"}\n"
 }

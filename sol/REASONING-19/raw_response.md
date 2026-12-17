@@ -1,1 +1,1 @@
-{"error":"The EHR patient list remained on Loading after reopening the application. I could not verify the potassium results."}
+{"hyperkalemia":false,"max_potassium":4.5,"result_count":2}

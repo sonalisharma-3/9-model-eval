@@ -6,22 +6,20 @@
   "arm": "baseline",
   "model": "gpt-6.2-astra",
   "model_key": "astra",
-  "auth_mode": "api",
+  "auth_mode": "subscription",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-astra-reasoning-66-f3f369",
-  "started": "2026-12-16T19:35:49.339Z",
-  "setup": "branch sandbox-e150-astra-reasoning-66-f3f369 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "branch": "sandbox-e150-astra-reasoning-66-e616e4",
+  "started": "2026-12-17T04:42:44.500Z",
+  "setup": "branch sandbox-e150-astra-reasoning-66-e616e4 ready: hid 72 records made by earlier runs, restored 17 records they changed",
   "exit": 0,
-  "seconds": 324,
+  "seconds": 139,
   "quota_hit": false,
   "tool_calls": {
     "browser_navigate": 1,
-    "browser_snapshot": 114,
-    "browser_click": 5,
-    "browser_type": 2,
-    "browser_press_key": 2,
-    "browser_wait_for": 1
+    "browser_snapshot": 25,
+    "browser_click": 18,
+    "browser_type": 1
   },
-  "tool_calls_total": 125,
+  "tool_calls_total": 45,
   "answer_parsed": true
 }

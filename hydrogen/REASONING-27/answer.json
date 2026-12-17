@@ -1,4 +1,8 @@
 {
-  "answer": null,
-  "finalText": ""
+  "answer": {
+    "hb_drop_met": true,
+    "lowest_hemoglobin": 6.8,
+    "result_count": 12
+  },
+  "finalText": "{\"hb_drop_met\": true, \"lowest_hemoglobin\": 6.8, \"result_count\": 12}\n"
 }

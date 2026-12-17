@@ -1,1 +1,1 @@
-{"plan_id":null,"member_id":null,"status":"The patient search and inbox stayed on Loading. I could not verify the coverage details or send the portal reply."}
+{"plan_id":"Plan 1 (Medicare Advantage)","member_id":"615814728"}

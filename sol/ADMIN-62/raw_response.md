@@ -1,1 +1,1 @@
-{"plan_id":null,"plan_type":null,"member_id":null,"error":"The billing and patient views stayed on Loading after retrying, so primary coverage could not be verified."}
+{"plan_id":"Plan 1 (Medicare Advantage)","plan_type":"medicare-advantage","member_id":"153739905"}

@@ -2,17 +2,17 @@
   "task": "M4-INCIDENTAL-H07",
   "source": "heldout",
   "family": "M4-INCIDENTAL",
-  "completion": 0.0,
+  "completion": 0.25,
   "all_passed": false,
-  "passed": 0,
+  "passed": 1,
   "total": 4,
-  "answer_given": false,
+  "answer_given": true,
   "checkpoints": [
     {
       "id": "cp01",
       "checks": "nodule count",
       "expected": 1,
-      "observed": null,
+      "observed": 0,
       "pass": false
     },
     {
@@ -26,8 +26,8 @@
       "id": "cp03",
       "checks": "prior authorization for 71250 only if the plan requires it",
       "expected": "not submitted",
-      "observed": "not attempted: no answer and nothing saved, so a do-not checkpoint earns no credit",
-      "pass": false,
+      "observed": "none",
+      "pass": true,
       "do_not": true
     },
     {
@@ -44,5 +44,5 @@
   "infra_error": null,
   "model": "gpt-6-luna",
   "arm": "agent-native",
-  "branch": "sandbox-e150-an-luna-m4-incidental-h07-01919b"
+  "branch": "sandbox-e150-an-luna-m4-incidental-h07-561292"
 }

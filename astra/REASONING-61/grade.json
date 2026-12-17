@@ -2,9 +2,9 @@
   "task": "REASONING-61",
   "source": "mimic",
   "family": "D3-PHARMACY-MAR",
-  "completion": 0.0,
+  "completion": 0.6667,
   "all_passed": false,
-  "passed": 0,
+  "passed": 2,
   "total": 3,
   "answer_given": true,
   "checkpoints": [
@@ -12,15 +12,15 @@
       "id": "cp01",
       "checks": "answer \"admin_count\"",
       "expected": "2",
-      "observed": null,
-      "pass": false
+      "observed": 2,
+      "pass": true
     },
     {
       "id": "cp02",
       "checks": "answer \"first_date\"",
       "expected": "2145-09-29",
-      "observed": null,
-      "pass": false
+      "observed": "2145-09-29",
+      "pass": true
     },
     {
       "id": "cp03",
@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gpt-6.2-astra",
   "arm": "baseline",
-  "branch": "sandbox-e150-astra-reasoning-61-f77df4"
+  "branch": "sandbox-e150-astra-reasoning-61-5e1530"
 }

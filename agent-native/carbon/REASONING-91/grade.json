@@ -33,5 +33,5 @@
   "infra_error": null,
   "model": "gemini-4-carbon-medium",
   "arm": "agent-native",
-  "branch": "sandbox-e150-an-carbon-reasoning-91-8aa992"
+  "branch": "sandbox-e150-an-carbon-reasoning-91-a4a663"
 }

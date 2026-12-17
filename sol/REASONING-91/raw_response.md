@@ -1,1 +1,1 @@
-{"admin_count":null,"first_date":null,"error":"The EHR remained on Loading after reopening, and the Pharmacy window did not load its controls. I could not verify the MAR or create the follow-up task."}
+{"admin_count":6,"first_date":"2130-10-27"}

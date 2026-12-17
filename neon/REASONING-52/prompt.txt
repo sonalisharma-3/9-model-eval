@@ -5,7 +5,7 @@ You are working in a hospital's software through its website, in a real browser.
 - Do the work through the applications. Everything you change is on your own practice copy of the record.
 - When you are done, reply with ONLY the final JSON object the task asks for (no prose around it).
 
-Hospital website: http://localhost:5200/?branch=sandbox-e150-neon-reasoning-52-8dd99b (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-neon-reasoning-52-8dd99b on every address.
+Hospital website: http://localhost:5200/?branch=sandbox-e150-neon-reasoning-52-cdf304 (sign in with "Try as" physician; the run is locked to that role). Keep ?branch=sandbox-e150-neon-reasoning-52-cdf304 on every address.
 
 TASK REASONING-52 (role: physician)
 Patient N931703 (Oliguria and anuria): for the hospital stay from 2115-09-28 to 2115-10-12 (UTC dates, inclusive; use every result timed inside those days), apply this rule: hyponatremia: any serum sodium (lab name "Sodium", not whole blood or urine) below 130 mEq/L. Is the rule met? Also give the min sodium in that window (mEq/L) and how many of those results fall in the window.

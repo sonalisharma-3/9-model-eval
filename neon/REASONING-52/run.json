@@ -6,23 +6,19 @@
   "arm": "baseline",
   "model": "gemini-4-neon-medium",
   "model_key": "neon",
-  "auth_mode": "api",
+  "auth_mode": "subscription",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-neon-reasoning-52-8dd99b",
-  "started": "2026-12-16T18:56:17.330Z",
-  "setup": "branch sandbox-e150-neon-reasoning-52-8dd99b ready: hid 72 records made by earlier runs, restored 17 records they changed",
-  "timedOut": true,
-  "exit": null,
-  "seconds": 1200,
-  "turns": null,
+  "branch": "sandbox-e150-neon-reasoning-52-cdf304",
+  "started": "2026-12-17T04:59:03.707Z",
+  "setup": "branch sandbox-e150-neon-reasoning-52-cdf304 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 316,
+  "turns": 1,
   "quota_hit": false,
   "tool_calls": {
-    "browser_navigate": 3,
-    "browser_snapshot": 51,
-    "browser_click": 21,
-    "browser_type": 2,
-    "browser_wait_for": 24
+    "read_file": 19,
+    "call_mcp_tool": 35
   },
-  "tool_calls_total": 101,
-  "answer_parsed": false
+  "tool_calls_total": 54,
+  "answer_parsed": true
 }
