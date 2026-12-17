@@ -1,4 +1,8 @@
 {
-  "answer": null,
-  "finalText": ""
+  "answer": {
+    "ordered": true,
+    "drug_order_count": 1,
+    "mar_admin_count": 2
+  },
+  "finalText": "{\"ordered\": true, \"drug_order_count\": 1, \"mar_admin_count\": 2}\n"
 }

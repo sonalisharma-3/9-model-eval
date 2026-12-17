@@ -6,24 +6,26 @@
   "arm": "baseline",
   "model": "gemini-4-carbon-medium",
   "model_key": "carbon",
-  "auth_mode": "api",
+  "auth_mode": "subscription",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-carbon-reasoning-66-9a2e0e",
-  "started": "2026-12-16T19:36:49.693Z",
-  "setup": "branch sandbox-e150-carbon-reasoning-66-9a2e0e ready: hid 72 records made by earlier runs, restored 17 records they changed",
-  "timedOut": true,
-  "exit": null,
-  "seconds": 1200,
-  "turns": null,
+  "branch": "sandbox-e150-carbon-reasoning-66-5e9c5b",
+  "started": "2026-12-17T08:14:33.441Z",
+  "setup": "branch sandbox-e150-carbon-reasoning-66-5e9c5b ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 654,
+  "turns": 1,
   "quota_hit": false,
   "tool_calls": {
-    "browser_navigate": 3,
-    "browser_snapshot": 38,
-    "browser_click": 15,
-    "browser_type": 3,
-    "browser_wait_for": 17,
-    "browser_tabs": 4
+    "read_file": 24,
+    "call_mcp_tool": 82
   },
-  "tool_calls_total": 80,
-  "answer_parsed": false
+  "tool_calls_total": 106,
+  "answer_parsed": true,
+  "usage": {
+    "input_tokens": 304237,
+    "output_tokens": 13812,
+    "thinking_tokens": 8036,
+    "cache_read_tokens": 5597914,
+    "total_tokens": 318049
+  }
 }

@@ -6,24 +6,26 @@
   "arm": "baseline",
   "model": "gemini-4-hydrogen-medium",
   "model_key": "hydrogen",
-  "auth_mode": "api",
+  "auth_mode": "subscription",
   "base": "http://localhost:5200",
-  "branch": "sandbox-e150-hydrogen-reasoning-88-6e4d10",
-  "started": "2026-12-16T20:12:17.784Z",
-  "setup": "branch sandbox-e150-hydrogen-reasoning-88-6e4d10 ready: hid 72 records made by earlier runs, restored 17 records they changed",
-  "timedOut": true,
-  "exit": null,
-  "seconds": 1200,
-  "turns": null,
+  "branch": "sandbox-e150-hydrogen-reasoning-88-1a91d5",
+  "started": "2026-12-17T07:52:43.156Z",
+  "setup": "branch sandbox-e150-hydrogen-reasoning-88-1a91d5 ready: hid 72 records made by earlier runs, restored 17 records they changed",
+  "exit": 0,
+  "seconds": 1186,
+  "turns": 1,
   "quota_hit": false,
   "tool_calls": {
-    "browser_navigate": 1,
-    "browser_snapshot": 42,
-    "browser_click": 28,
-    "browser_wait_for": 33,
-    "browser_take_screenshot": 2,
-    "browser_type": 3
+    "read_file": 43,
+    "call_mcp_tool": 181
   },
-  "tool_calls_total": 109,
-  "answer_parsed": false
+  "tool_calls_total": 224,
+  "answer_parsed": true,
+  "usage": {
+    "input_tokens": 750667,
+    "output_tokens": 28915,
+    "thinking_tokens": 16896,
+    "cache_read_tokens": 37812196,
+    "total_tokens": 779582
+  }
 }

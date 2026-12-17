@@ -1,9 +1,9 @@
-# REASONING-50: 0 of 3 checkpoints passed (completion 0.00)
+# REASONING-50: 3 of 3 checkpoints passed (completion 1.00)
 
-Branch `sandbox-e150-carbon-reasoning-50-661d54`. Observed = what the grader read: the answer field, or the records saved on the branch.
+Branch `sandbox-e150-carbon-reasoning-50-de014a`. Observed = what the grader read: the answer field, or the records saved on the branch.
 
 | # | Checks | Expected | Observed | Pass |
 |---|---|---|---|---|
-| cp01 | answer "hyponatremia" | true | null | **no** |
-| cp02 | answer "min_sodium" | 126 (±0.05) | null | **no** |
-| cp03 | answer "result_count" | 30 | null | **no** |
+| cp01 | answer "hyponatremia" | true | true | yes |
+| cp02 | answer "min_sodium" | 126 (±0.05) | 126 | yes |
+| cp03 | answer "result_count" | 30 | 30 | yes |
